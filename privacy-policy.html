@@ -1,0 +1,19 @@
+---
+title: Política de Privacidade
+permalink: /privacy-policy/
+---
+<article class="text-page">
+  <h1>Política de Privacidade</h1>
+  <h2>Que dados são recolhidos</h2>
+  <p>Este site não utiliza cookies, publicidade nem ferramentas de análise de tráfego.</p>
+  <h2>Formulário de contacto</h2>
+  {% if site.form_endpoint == "" %}
+  <p>O formulário abre a sua aplicação de email. Os dados só são enviados quando enviar a mensagem.</p>
+  {% else %}
+  <p>O nome, o email e a mensagem que enviar são processados por um serviço externo de formulários (Formspree) e usados apenas para responder ao seu contacto.</p>
+  {% endif %}
+  <h2>Alojamento</h2>
+  <p>O site está alojado no GitHub Pages, que pode registar o endereço IP dos visitantes por motivos de segurança. Consulte a <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">declaração de privacidade do GitHub</a>.</p>
+  <h2>Os seus direitos</h2>
+  <p>Pode pedir o acesso, a correção ou a eliminação dos seus dados através de <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p>
+</article>

@@ -1,0 +1,30 @@
+---
+title: Serviços
+permalink: /servicos/
+description: Consultoria, cirurgia e anestesia, análises clínicas e serviços de imagem para animais exóticos.
+---
+{% assign img = site.images | relative_url %}
+<section class="split container split-top">
+  <img src="{{ img }}/8365BA32-D7C3-42B0-91EC-2BA4847B1BD2_1_105_c.jpeg" alt="Carolina Magro a segurar um furão">
+  <blockquote>
+    <p>“Tenho a sorte de ter a meu lado uma equipa multidisciplinar e extremamente qualificada de auxiliares, enfermeiras e médicas-veterinárias. Só assim se torna possível oferecer os melhores cuidados a qualquer tipo de paciente.”</p>
+    <footer>Carolina Magro Exotic Vet</footer>
+  </blockquote>
+</section>
+
+<header class="page-title">
+  <h1>Serviços</h1>
+  <p>Ajudar a garantir o melhor serviço e cuidados especializados.</p>
+</header>
+
+<div class="service-list container">
+  {% for s in site.data.services.details %}
+  <section class="split">
+    <img src="{{ img }}/{{ s.image }}" alt="{{ s.alt }}" loading="lazy">
+    <div>
+      <h2>{{ s.title }}</h2>
+      {{ s.text | markdownify }}
+    </div>
+  </section>
+  {% endfor %}
+</div>

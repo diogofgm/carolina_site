@@ -1,0 +1,51 @@
+---
+title: Carolina Magro
+---
+{% assign img = site.images | relative_url %}
+<section class="slider hero" data-slider data-autoplay aria-label="Destaques">
+  <div class="slide is-active">
+    <img src="{{ img }}/gecko-banner-web.jpg" alt="Carolina Magro a segurar um gecko">
+    <div class="hero-text">
+      <h1>No Species<br>Left Behind</h1>
+      <p class="hero-name">Carolina Magro</p>
+      <p class="hero-role">Médica Veterinária de Animais Exóticos</p>
+    </div>
+  </div>
+  <div class="slide">
+    <img src="{{ img }}/bird-banner-web.jpg" alt="Carolina Magro com um papagaio">
+    <div class="hero-text">
+      <p class="hero-title">No Species<br>Left Behind</p>
+      <p class="hero-name">Carolina Magro</p>
+      <p class="hero-role">Médica Veterinária de Animais Exóticos</p>
+    </div>
+  </div>
+</section>
+
+<section class="about container">
+  <img class="about-photo" src="{{ img }}/SobreMim.jpg" alt="Carolina Magro com um camaleão ao ombro">
+  <div>
+    <h2>Sobre Mim</h2>
+    <p>Sou Médica Veterinária certificada em medicina e cirurgia de animais exóticos.</p>
+    <p>O meu objectivo é assegurar um padrão de excelência na prestação de serviços de medicina veterinária de qualidade para todas as espécies. Defendo o esforço colaborativo na profissão e integro diversas equipas multidisciplinares, visando sempre o melhor para os meus pacientes.</p>
+    <a class="button" href="{{ '/sobre-mim/' | relative_url }}" aria-label="Saiba mais sobre mim">Saiba mais</a>
+  </div>
+</section>
+
+<section class="services-band">
+  <div class="container">
+    <h2>Serviços</h2>
+    <p class="services-intro">Aves, répteis, anfíbios, roedores, coelhos e outros pequenos mamíferos lançam-nos desafios únicos de diagnóstico e tratamento, que devem ser adaptados às particularidades de saúde e comportamento de cada espécie.</p>
+    <ul class="services-grid">
+      {% for s in site.data.services.highlights %}
+      <li>{% include icons/{{ s.icon }}.svg %}<span>{{ s.text }}</span></li>
+      {% endfor %}
+    </ul>
+    <a class="button button-green" href="{{ '/servicos/' | relative_url }}" aria-label="Saiba mais sobre os serviços">Saiba mais</a>
+  </div>
+</section>
+
+<section class="find">
+  <h2>Onde me encontrar</h2>
+  {% include map.html %}
+  {% include clinics.html %}
+</section>

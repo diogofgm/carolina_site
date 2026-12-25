@@ -1,0 +1,37 @@
+# Ícones na página inicial
+highlights:
+  - icon: syringe
+    text: Análises clínicas adaptadas para animais exóticos
+  - icon: file-waveform
+    text: Serviço de imagem e imagem avançada Hospitalar (ecografia, endoscopia, TAC).
+  - icon: heart-pulse
+    text: Cirurgia de tecidos moles e cirurgia de mínima invasão
+  - icon: hand-holding-medical
+    text: Serviço de anestesia para animais exóticos
+  - icon: handshake
+    text: Consultoria de apoio a Centros de Atendimento Médico Veterinários (CAMVs) parceiros
+  - icon: flask
+    text: Investigação científica
+
+# Blocos da página Serviços
+details:
+  - title: Consultoria
+    image: Consultoria.jpg
+    alt: Carolina Magro com equipamento cirúrgico a segurar um pequeno roedor
+    text: |
+      Aconselhamento e discussão de casos com colegas.
+
+      Garanta que está a oferecer o melhor diagnóstico e tratamento aos seus pacientes, sem perder tempo.
+  - title: Cirurgia e Anestesia
+    image: Cirurgia.jpg
+    alt: Equipa a realizar uma cirurgia com microscópio
+    text: |
+      Serviço de cirurgia avançada para todas as espécies de animais exóticos. “Tenho a sorte de ter a meu lado uma equipa multidisciplinar e extremamente qualificada de auxiliares, enfermeiras e médicas-veterinárias. Só assim se torna possível oferecer os melhores cuidados cirúrgicos e anestésicos a qualquer tipo de paciente. Minimizando os riscos e aumentando exponencialmente a taxa de sucesso”.
+  - title: Análises
+    image: Analises.jpg
+    alt: Análises clínicas
+    text: Análises clínicas adaptadas para animais exóticos.
+  - title: Serviços de Imagem
+    image: ServicoImagem.jpg
+    alt: Serviço de imagem
+    text: Serviço de imagem e imagem avançada Hospitalar (ecografia, endoscopia, TAC).

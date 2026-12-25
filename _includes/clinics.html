@@ -1,0 +1,14 @@
+<div class="clinics container">
+  {% for c in site.data.clinics %}
+  <article class="clinic">
+    <img src="{{ site.images | relative_url }}/{{ c.logo }}" alt="" width="300" height="300" loading="lazy">
+    <h3>{{ c.name }}</h3>
+    <p>{{ c.type }}</p>
+    <ul>
+      <li>{% include icons/envelope.svg %}<a href="mailto:{{ c.email }}">{{ c.email }}</a></li>
+      <li>{% include icons/phone.svg %}<a href="tel:{{ c.phone | remove: ' ' }}">{{ c.phone }}</a></li>
+      <li>{% include icons/location-dot.svg %}<span>{{ c.address }}</span></li>
+    </ul>
+  </article>
+  {% endfor %}
+</div>

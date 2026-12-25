@@ -1,0 +1,9 @@
+<header class="site-header">
+  <a class="logo" href="{{ '/' | relative_url }}"><img src="{{ site.images | relative_url }}/Logo-CarolinaMagro-02.png" width="1186" height="390" alt="Carolina Magro Exotic Vet"></a>
+  {% include social.html %}
+  <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu">{% include icons/bars.svg %}</button>
+  <nav id="menu" class="menu" aria-label="Principal">
+    {% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+</header>

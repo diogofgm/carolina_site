@@ -1,0 +1,49 @@
+---
+title: Sobre Mim
+permalink: /sobre-mim/
+description: Percurso, formação e certificações de Carolina Magro, Médica Veterinária de Animais Exóticos.
+---
+{% assign img = site.images | relative_url %}
+<div class="banner banner-about"><img src="{{ img }}/alexander-sinn-unsplash-scaled.jpg" alt=""></div>
+
+<section class="profile container">
+  <img src="{{ img }}/SobreMim-1-e1698884906620.jpg" alt="Carolina Magro com uma arara no ombro">
+  <div>
+    <h1>Drª Carolina Magro</h1>
+    <p>Médica Veterinária de Animais Exóticos</p>
+    <p>DVM MSc GPCert (Ex AP)<br>MOVM MRCVS MARAV MAEMV</p>
+  </div>
+</section>
+
+<ol class="timeline container">
+  {% for t in site.data.timeline %}
+  <li>
+    <div class="timeline-date">{% if t.date %}<strong>{{ t.date }}</strong>{% endif %}<span>{{ t.label }}</span></div>
+    <div class="timeline-icon">{% include icons/{{ t.icon }}.svg %}</div>
+    <div class="timeline-card">
+      <h2>{{ t.title }}</h2>
+      <p>{{ t.text }}</p>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+
+<section class="more container">
+  <h2>Mais Sobre Mim</h2>
+  <div class="columns">
+    <p>Em 2012, concluiu o Ciclo preparatório do Mestrado Integrado de Medicina Veterinária pela Universidade dos Açores (UAç), e em 2016, completou o Mestrado Integrado de Medicina Veterinária pela Faculdade de Medicina Veterinária da Universidade de Lisboa (FMV-ULisboa).</p>
+    <p>Em 2017 obteve a Pós-graduação de Medicina e Cirurgia em animais exóticos pela Faculdade de Medicina Veterinária da Universidade Lusófona (FMV-ULHT).</p>
+    <p>Em 2019 conclui a sua segunda Pós-graduação em clínica de animais exóticos, tonando-se uma das primeiras portuguesas a obter a certificação internacional “GP Cert (Ex AP)”, reconhecida pela International School of Veterinary Post-graduate Studies (ISVPS).</p>
+    <p>Realizou diversos estágios, nacionais e internacionais, dos quais se destacam a sua passagem pelo departamento de animais exóticos do centro de especialidades de Sydney “North Shore Veterinary Specialist Center”, em 2016 e as suas estadias no “North Richmond Veterinary Hospital” em 2016 e 2022.</p>
+    <p>Desempenha o papel de formadora desde 2020 na área dos animais exóticos no curso de Auxiliares Veterinários da empresa Formação Talento.</p>
+    <p>Em 2020 iniciou a sua atual parceria com o departamento de ciências reprodutivas da Universidade de NewCastle, Australia.</p>
+    <p>Ao longo do seu percurso académico realizou formação contínua com notáveis profissionais nas áreas de medicina e cirurgia de novos animais de companhia e Diagnóstico por imagem, como por exemplo: Dr Rui Patrício DVM MSc, Dra Michelle Dalli BSc, BVSc, Dr David Vella BSc, BVSc (Hons) DABVP (ECM), Dr Jo Sheen BVM&amp;S CertZooMed DABVP (Exotic Companion mammals), Dr Joana Pontes DVM MSc ECVDI resident.</p>
+    <p>Atualmente frequenta o 3º Curso de Formação em Patologia Clínica de Pets não convencionais, na Vetschool de São Paulo.</p>
+    <p>*MOVM – Membro da ordem dos médicos veterinários; MRCVS – Member of the royal college of veterinary surgeons; MARAV – Member of the association of reptile and amphibian Veterinarians; MAEMV – Member of the association of exotic mammal veterinarians.</p>
+  </div>
+</section>
+
+<section class="slider slider-wide" data-slider aria-label="Fotografias de cirurgia">
+  <div class="slide is-active"><img src="{{ img }}/Cirurgia.jpg" alt="Equipa a realizar uma cirurgia com microscópio"></div>
+  <div class="slide"><img src="{{ img }}/Foto-2.jpg" alt="Carolina Magro durante uma cirurgia com endoscópio"></div>
+</section>

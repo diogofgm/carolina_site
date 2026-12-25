@@ -1,0 +1,24 @@
+- name: VETOEIRAS
+  type: Hospital Veterinário
+  logo: VetOeiras.png
+  email: geral@vetoeiras.pt
+  phone: "+351 214 415 438"
+  address: Estrada de Oeiras, nº18 - 20 2780-114 Oeiras
+- name: ZOONIVERSO
+  type: Clínica Veterinária
+  logo: Zooniverso.png
+  email: zooniversoveterinario@gmail.com
+  phone: "+351 932 751 167"
+  address: Estrada Nacional 5, C.C.E.Leclerc, Loja 24, Montijo
+- name: AZEVET
+  type: Clínica Veterinária
+  logo: Azevet.png
+  email: geral@azevet.pt
+  phone: "+351 212 183 101"
+  address: Rua de Lisboa (EN 10), nº 453, 2925-566 Azeitão
+- name: BLUEVET
+  type: Consultório Veterinário de Almada
+  logo: BlueVet.png
+  email: bluevet23@gmail.com
+  phone: "+351 936 424 645"
+  address: Rua D. Sancho I nº19 C 2800-713 Cacilhas

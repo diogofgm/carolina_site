@@ -1,0 +1,25 @@
+---
+title: Galeria
+permalink: /galeria/
+description: Fotografias de Carolina Magro no trabalho com animais exóticos.
+photos:
+  - file: Foto-1.jpeg
+    alt: Carolina Magro e uma colega com máscaras e toucas cirúrgicas
+  - file: Foto-1-1.jpg
+    alt: Carolina Magro com um papagaio verde envolto numa toalha
+  - file: Foto-2.jpeg
+    alt: Carolina Magro no bloco operatório a segurar um pequeno roedor
+  - file: Foto-3.jpg
+    alt: Carolina Magro em consulta
+  - file: Foto-2-1.jpg
+    alt: Carolina Magro e a equipa durante um procedimento
+  - file: Foto-1.jpg
+    alt: Carolina Magro durante um procedimento
+---
+{% assign img = site.images | relative_url %}
+<h1 class="visually-hidden">Galeria</h1>
+<div class="gallery container" data-gallery>
+  {% for p in page.photos %}
+  <a href="{{ img }}/{{ p.file }}"><img src="{{ img }}/{{ p.file }}" alt="{{ p.alt }}"{% if forloop.index > 3 %} loading="lazy"{% endif %}></a>
+  {% endfor %}
+</div>

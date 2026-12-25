@@ -1,21 +1,11 @@
-<!-- begin footer -->
-<footer class="footer">
-  <div class="container">
-    <div class="row">
-      <div class="col col-12">
-
-        <ul class="footer_nav list-reset">
-          {% for item in site.data.footer.footer_menu__settings.menu__items %}
-          <li class="footer_nav__item">
-            <a href="{{ item.url | relative_url }}" class="footer_nav__link">{{ item.title }}</a>
-          </li>
-          {% endfor %}
-        </ul>
-
-        <div class="copyright">{{ site.data.footer.copyright_text_html }}</div>
-
-      </div>
-    </div>
-  </div>
+<footer class="site-footer">
+  <a class="footer-logo" href="{{ '/' | relative_url }}"><img src="{{ site.images | relative_url }}/Logo-CarolinaMagro-01.png" alt="Carolina Magro Exotic Vet" loading="lazy"></a>
+  <nav class="footer-menu" aria-label="Rodapé">
+    {% for item in site.data.navigation %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+    {% endfor %}
+  </nav>
+  <p class="footer-name">Drª Carolina Magro</p>
+  <p>Médica Veterinária de Animais Exóticos<br><em>DVM MSc GPCert (Ex AP) | MOVM MRCVS MARAV MAEMV</em></p>
+  {% include social.html %}
+  <p class="legal"><span>Copyright © {{ site.time | date: "%Y" }} Carolina Magro</span> <span class="dot" aria-hidden="true"></span> <a href="{{ '/privacy-policy/' | relative_url }}">Política de Privacidade</a></p>
 </footer>
-<!-- end footer -->

@@ -1,24 +1,13 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: " en" }}">
-
+<html lang="{{ page.lang | default: site.lang }}">
 {% include head.html %}
-
 <body>
-
-    {% if site.data.general_settings.google-analytics %}
-        {% include google-analytics.html %}
-    {% endif %}
-
-    {% include header.html %}
-
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+  {% include header.html %}
+  <main id="conteudo">
     {{ content }}
-
-    <div class="top" title="Top"><i class="ion ion-ios-arrow-up"></i></div>
-
-    {% include footer.html %}
-  
-    <script src="/js/scripts.js"></script>
-    <script src="/js/common.js"></script>
+  </main>
+  {% include footer.html %}
+  <script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>
 </body>
-
 </html>

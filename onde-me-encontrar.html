@@ -1,0 +1,35 @@
+---
+title: Onde me encontrar
+permalink: /onde-me-encontrar/
+description: Clínicas e hospitais veterinários parceiros de Carolina Magro, com contactos e moradas.
+---
+{% include map.html %}
+<section class="find">
+  <h1>Onde me encontrar</h1>
+  <p class="lead">Centros de atendimento médico-veterinário parceiros e os seus dados de contacto.</p>
+  {% include clinics.html %}
+</section>
+
+<form class="contact" method="post" action="{{ site.form_endpoint }}"{% if site.form_endpoint == "" %} data-mailto="{{ site.email }}"{% endif %}>
+  <fieldset>
+    <legend>Nome <span aria-hidden="true">*</span></legend>
+    <input name="nome" aria-label="Nome" placeholder="Nome" autocomplete="given-name" required>
+    <input name="sobrenome" aria-label="Sobrenome" placeholder="Sobrenome" autocomplete="family-name" required>
+  </fieldset>
+  <label>Assunto <span aria-hidden="true">*</span>
+    <select name="assunto" required>
+      <option>Formação</option>
+      <option>Investigação</option>
+      <option>Serviços</option>
+      <option>Outro assunto</option>
+    </select>
+  </label>
+  <label>Email <span aria-hidden="true">*</span>
+    <input type="email" name="email" autocomplete="email" required>
+  </label>
+  <label>Mensagem <span aria-hidden="true">*</span>
+    <textarea name="mensagem" rows="5" required></textarea>
+  </label>
+  <button class="button" type="submit">Enviar</button>
+  <p class="note">*Este formulário não deverá ser utilizado para o agendamento de consultas.</p>
+</form>
